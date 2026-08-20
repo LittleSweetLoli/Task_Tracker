@@ -1,0 +1,20 @@
+version: "3.9"
+
+services:
+  db: 
+    image: mysql
+    environment: 
+      MYSQL_DATABASE: tasktracker
+      MYSQL_USER: user 
+      MYSQL_PASSWORD: userpass123
+      MYSQL_ROOT_PASSWORD: pass323
+    ports: 
+      - "3306:3306"
+  app: 
+    build: . 
+    ports:
+      - "3000:3000"
+
+
+  
+    
